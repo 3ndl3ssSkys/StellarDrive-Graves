@@ -1,0 +1,15 @@
+{
+  "id": "graves",
+  "name": "Graves",
+  "author": "EndlessSkys",
+  "version": "1.0.0",
+  "description": "When you die, a gravestone with your name marks the spot and holds what you were carrying.\n\n- Open the plot with **F** to take things back out\n- Targeting computers list it, so you can find your way back\n- Die aboard a ship and the grave goes on that ship's floor\n- Write a note on it, or take it off the targeting computers\n- Recycle the headstone to take everything at once\n\nEvery player needs this mod, and so does the server.",
+  "thumbnail": "",
+  "images": [],
+  "needs": [],
+  "ai": "ai-assisted",
+  "development": "active",
+  "tags": [
+    "utility"
+  ]
+}
