@@ -25,6 +25,10 @@ You need the [.NET SDK](https://dotnet.microsoft.com/download) (8 or newer) and 
 
 The DLL ends up in `bin/Release`.
 
+## Credits
+
+EndlessSkys
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE).
