@@ -1,5 +1,7 @@
 # Graves
 
+![Graves](media/thumbnail.jpg)
+
 When you die, a gravestone with your name marks the spot and holds what you were carrying.
 
 - Open the plot with **F** to take things back out
